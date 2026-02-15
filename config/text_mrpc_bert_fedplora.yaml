@@ -1,0 +1,39 @@
+# Federated Learning Settings
+num_users: 100
+num_selected_users: 10
+round: 150
+tau: 1
+batch_size: 16
+optimizer: adamw
+local_lr: 0.001
+local_momentum: 0.5
+decay_weight: 0.99
+global_momentum: 0.9
+lr_scheduler_type: linear
+lr_step_size: 1
+optimizer_weight_decay: 0.0
+
+# Algorithm Settings
+model_heterogeneity: fedplora
+
+# Model Settings
+model: bert-base-uncased
+peft: lora
+lora_layer: 12
+max_rank: 1
+agg_mode: ParallelFedAgg
+num_tied_layer: 16
+dist_mode: duplicate
+density: 1
+sparsity_type: NM_structured
+
+# Heterogeneity Settings
+heterogeneous_group: [1/3, 1/3, 1/3]
+num_tied_layer0: 1
+num_tied_layer1: 4
+num_tied_layer2: 16
+
+# Dataset Settings
+data_type: text
+dataset: mrpc
+iid: 1
