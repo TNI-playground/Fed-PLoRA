@@ -1,6 +1,8 @@
-# Fed-PLoRA example on GLUE MRPC
+# Fed-PLoRA
 
-This repository provides an example of Fed-PLoRA on the GLUE MRPC task using BERT-base.
+**Heterogeneous Federated Fine-Tuning with Parallel One-Rank Adaptation, ICLR 2026**
+
+This repository contains an official reference implementation of **Fed-PLoRA**.  
 
 ## Install dependencies
 
